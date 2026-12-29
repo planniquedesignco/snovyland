@@ -4,7 +4,7 @@ compatibility_date = "2026-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "snovyland-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "28c4dc78-1fdb-4c0b-90d6-691f5c757d1f"
 [[r2_buckets]]
 binding = "MEDIA"
 bucket_name = "snovyland-media"
