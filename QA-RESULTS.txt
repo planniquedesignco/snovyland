@@ -1,0 +1,27 @@
+Catalogue: 14 verified-rate tickets
+Authentication passed
+Server-calculated price, mock payment, order tracking and duplicate redemption protection passed
+Stock reservation, shipping, cancellation and safe archival passed
+Contact and email status log passed
+R2-compatible local upload flow passed
+ALL TESTS PASSED
+/ 200
+/shop 200
+/explore 200
+/visit 200
+/contact 200
+/cart 200
+/checkout 200
+/track 200
+/order 200
+/admin 200
+/product 200
+/assets/logo.webp 200
+/assets/forest.webp 200
+/assets/hero.mp4 200
+/assets/hero-mobile.mp4 200
+/assets/app.js 200
+/assets/admin.js 200
+
+Chromium launch: blocked (missing binary; official browser download returned HTTP 403).
+Actual live Cloudflare, Billplz and Resend not tested; local adapters and simulated payment passed.
