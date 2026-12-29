@@ -1,6 +1,6 @@
 import {defaults} from '../../public/assets/data.js';
 const headers={'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'};
-const out=(v,status=200,extra={})=>new Response(JSON.stringify(v),{status,headers:{...headers,...extra}});
+const out=(v,status=200,extra={})=>new Response(JSON.stringify(v),{status,headers:{...headers,...extra}}); 
 const err=(s,status=400)=>Object.assign(new Error(s),{status});
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const clean=(s,max=300)=>String(s??'').trim().slice(0,max);
