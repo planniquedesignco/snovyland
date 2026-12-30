@@ -1,0 +1,2 @@
+import {$,api,result,esc} from './shared.js';
+const code=location.hash.slice(1);api('verify-ticket',{code}).then(t=>$('#main').innerHTML=result(t)+'<button id="retry" class="secondary" style="width:100%;margin-top:16px">Refresh status</button>').catch(e=>$('#main').innerHTML='<div class="panel stack"><h1>Unable to verify</h1><p class="error">'+esc(e.message)+'</p><button id="retry">Try again</button></div>').finally(()=>{if($('#retry'))$('#retry').onclick=()=>location.reload()});
