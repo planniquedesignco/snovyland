@@ -6,7 +6,7 @@
 .hero-bg{translate:var(--mx,0px) var(--my,0px);transition:translate .25s ease-out}.btn:disabled{opacity:.48;cursor:not-allowed;transform:none;box-shadow:none}.hero-content{filter:drop-shadow(0 2px 8px #062e4c60)}.product .copy h3{overflow-wrap:anywhere}.feature-media{background:linear-gradient(145deg,#effaff,#b4dcec 75%)}.nav-links a:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid #24a1e6;outline-offset:5px}.footer .socials a:hover{background:#ffffff20}.cartline .textlink{font-size:13px}.admin .panel{overflow:hidden}.admin button{white-space:normal}.footer:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.19;background-image:radial-gradient(circle,#fff 1px,transparent 2px),radial-gradient(circle,#fff 1px,transparent 1.5px);background-size:83px 83px,137px 137px;background-position:10px 50px,30px 0}.footer .wrap{z-index:1}
 .hero h1 i{font-style:normal;display:inline-block;animation:heroIn .9s both;animation-delay:calc(var(--word)*.085s + .12s)}.hero h1 span+span i{animation-delay:calc(var(--word)*.085s + .32s)}.feature.reveal figure img{scale:1.08;transition:scale 1s cubic-bezier(.2,.8,.2,1),transform .5s}.feature.reveal.in figure img{scale:1}.hero-content{z-index:2}.hero-wave{z-index:1}.pagehead{overflow:hidden}.mobile-menu .btn{flex:none}@media(max-width:600px){.grid.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero h1 i{white-space:nowrap}}@media print{#header,#footer,#snow,#loading,.float,.btn,#toast{display:none!important}body{background:white}.panel{box-shadow:none}.pagehead{padding:15px 0}}
 
-/* V2 — public storefront refinement */
+/* V2 â€” public storefront refinement */
 :root{--radius:20px}
 body:not(.admin-body) .section{padding-block:clamp(48px,6.2vw,82px)}
 body:not(.admin-body) h2{font-size:clamp(2rem,4.2vw,3.3rem)}
@@ -154,7 +154,7 @@ body:not(.admin-body) .section{padding-block:45px}.pagehead-snow{min-height:195p
 .reel-card.active-reel{box-shadow:0 9px 20px #17456a2f}
 @media (min-width:901px){.reels-track:has(.reel-card:nth-child(2):last-child){justify-content:center}.reels-track:has(.reel-card:nth-child(2):last-child) .reel-card{flex-basis:42%}}
 
-/* Snovyland V2 — first-visit mascot, light internal page arrival. */
+/* Snovyland V2 â€” first-visit mascot, light internal page arrival. */
 /* Hide the original loader before JS runs so repeat navigation never flashes the mascot.
    If startup fails, the static loader cannot obstruct the page. */
 #loading:not(.mascot-loader){opacity:0;visibility:hidden;pointer-events:none;transition:none}
@@ -191,7 +191,7 @@ body.snovy-arriving #main>.pagehead+section:not(.hero){animation:none}
 #loading:not(.mascot-loader) img,#loading:not(.mascot-loader) span,
 #loading:not(.mascot-loader):before,#loading:not(.mascot-loader):after{animation-play-state:paused}
 
-/* Mobile homepage experience carousel — swipe, peek and autoplay, no extra controls. */
+/* Mobile homepage experience carousel â€” swipe, peek and autoplay, no extra controls. */
 @media(max-width:700px){
  .grid.experiences{
   display:flex;position:relative;gap:12px;overflow-x:auto;overflow-y:hidden;
@@ -345,7 +345,7 @@ body:not(.admin-body) .split p{margin:14px 0 20px}
 .ticket-art .ticket-photo{display:none;position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center;border-radius:0;transform:none;transition:transform .4s ease;scale:1}
 .ticket-art.has-photo .ticket-photo{display:block}
 .ticket-art .ticket-brand{display:none;position:absolute;inset:12px auto auto 12px;z-index:2;width:58px;height:58px;padding:6px;background:#fff;border-radius:12px;box-shadow:0 2px 9px #12355820}
-.ticket-art.has-photo .ticket-brand{display:grid;place-items:center}
+.ticket-art.has-photo .ticket-brand{display:none}
 .ticket-art .ticket-brand img{width:100%;height:100%;aspect-ratio:auto;object-fit:contain;border-radius:0;transform:none;scale:1}
 .ticket-card{background:#fff;border-radius:19px;border:1px solid #dcebf2;box-shadow:0 7px 25px #13466809;overflow:hidden}
 .ticket-card .ticket-copy{position:relative;border-top:1px dashed #bad7e5;padding:20px 20px 18px;gap:9px;flex:1}
