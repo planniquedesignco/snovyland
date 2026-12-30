@@ -1,0 +1,8 @@
+SNOVYLAND - admission update
+Replace the files in this archive at the same repository paths. Add the new migration and ticket-docs module. Do not delete existing files.
+Before deployment: back up D1 and run from the repository root:
+  npm install
+  npx wrangler d1 migrations apply snovyland-db --remote
+Then deploy via GitHub / Cloudflare Pages. Ensure nodejs_compat is enabled in Pages settings if the dashboard overrides wrangler.toml. Existing Billplz and Resend secrets remain required.
+Test with sandbox payment, check email attachments, My Booking, and admin Ticket Scanner. Scan each ticket twice; the second attempt must fail. Camera scanning requires HTTPS and browser BarcodeDetector support; manual code entry is available otherwise. Existing paid bookings generate tickets on lookup or email retry; reconcile any previously admitted guests manually before using these codes. Existing successful emails are not automatically resent. This update preserves shipping for physical items only. Invoice is a normal payment invoice, not a Malaysian validated e-Invoice.
+Verification: JS syntax and SQLite migration checked. npm registry inaccessible in authoring environment; dependencies, actual QR/PDF output, browser camera, live payment and email not end-to-end tested. Do not enable production sales until sandbox acceptance tests pass.
